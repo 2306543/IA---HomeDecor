@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Login — HomeDecorCo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><img src="../Assets/logo.png" alt="logo"><span>HomeDecorCo</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Login</h1>
+    <form id="login-form" class="card" style="max-width:420px">
+      <div class="form-row">
+        <div class="field">
+          <label>Username</label>
+          <input name="username" type="text" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label>Password</label>
+          <input name="password" type="password" required>
+        </div>
+      </div>
+      <div style="display:flex; gap:0.6rem">
+        <button class="btn" type="submit">Login</button>
+        <a class="btn secondary" href="register.html">Register</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> HomeDecorCo</footer>
+  <script src="../scripts.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

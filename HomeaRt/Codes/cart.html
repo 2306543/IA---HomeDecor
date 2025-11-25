@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cart — HomeDecor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><img src="../Assets/logo.png" alt="logo"><span>HomeDecor</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Your Cart</h1>
+
+    <table class="table card">
+      <thead>
+        <tr><th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th><th></th></tr>
+      </thead>
+      <tbody id="cart-items"></tbody>
+    </table>
+
+    <div style="display:flex; justify-content:flex-end; gap:1rem; align-items:center; flex-wrap:wrap">
+      <div style="min-width:240px" class="card">
+        <p>Subtotal: <strong id="subtotal">$0.00</strong></p>
+        <p>Discount: <strong id="discount">$0.00</strong></p>
+        <p>Tax: <strong id="tax">$0.00</strong></p>
+        <p>Total: <strong id="total">$0.00</strong></p>
+      </div>
+      <div style="display:flex; gap:0.6rem">
+        <a class="btn secondary" id="clear-cart">Clear All</a>
+        <a class="btn" href="checkout.html">Checkout</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> HomeDecor</footer>
+  <script src="../scripts.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // ensure cart page renders totals after DOMContentLoaded; scripts.js will handle it
+  </script>
+</body>
+</html>

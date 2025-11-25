@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Checkout — HomeDecor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><img src="../Assets/logo.png" alt="logo"><span>HomeDecor</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Checkout</h1>
+
+    <div style="display:flex; gap:1rem; flex-wrap:wrap">
+      <form id="checkout-form" class="card" style="flex:1; min-width:320px">
+        <h3>Shipping Details</h3>
+        <label>Full name</label>
+        <input name="ship_name" type="text" required>
+        <label>Address</label>
+        <textarea name="ship_address" rows="4" required></textarea>
+        <h3>Payment</h3>
+        <label>Amount to pay</label>
+        <input name="amount" type="number" min="0" step="0.01" required>
+        <div style="margin-top:0.8rem; display:flex; gap:0.6rem">
+          <button class="btn" type="submit">Confirm</button>
+          <a class="btn secondary" href="cart.html">Cancel</a>
+        </div>
+      </form>
+
+      <div class="card" style="min-width:260px">
+        <h3>Order Summary</h3>
+        <p>Subtotal: <strong id="subtotal">$0.00</strong></p>
+        <p>Discount: <strong id="discount">$0.00</strong></p>
+        <p>Tax: <strong id="tax">$0.00</strong></p>
+        <p>Total: <strong id="total">$0.00</strong></p>
+        <p style="font-size:0.85rem; color:var(--muted)">You can clear cart before checkout if you wish.</p>
+        <div style="margin-top:0.6rem">
+          <button id="clear-cart" class="btn secondary">Clear All</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> HomeDecor</footer>
+  <script src="../scripts.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

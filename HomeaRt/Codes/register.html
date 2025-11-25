@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Register — HomeDecor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><img src="../Assets/logo.png" alt="logo"><span>HomeDecor</span></div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Register</h1>
+    <form id="register-form" class="card" style="max-width:520px">
+      <div class="form-row">
+        <div class="field">
+          <label>Full Name</label>
+          <input name="fullname" type="text" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label>Email</label>
+          <input name="email" type="email" required>
+        </div>
+        <div class="field">
+          <label>Username</label>
+          <input name="username" type="text" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="field">
+          <label>Password</label>
+          <input name="password" type="password" required>
+        </div>
+      </div>
+      <button class="btn" type="submit">Create Account</button>
+    </form>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> HomeDecor</footer>
+  <script src="../scripts.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+
+
+/* Root variables */
+:root{
+  --primary: #0b67a4;       
+  --accent: #f6c85f;        
+  --card: #ffffff;
+  --text: #222;
+  --muted: #666;
+  --radius: 12px;
+  --container: 1100px;
+  --max-mobile: 600px;
+  --max-desktop: 950px;
+  --font-main: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; font-family:var(--font-main); color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased}
+.container{max-width:var(--container); margin:0 auto; padding:1rem}
+
+.header{
+  background:linear-gradient(90deg,var(--primary), #0f86c9);
+  color:white;
+  padding:0.6rem 0;
+  box-shadow:0 2px 6px rgba(0,0,0,0.08);
+}
+.header .nav{
+  display:flex; align-items:center; gap:1rem; justify-content:space-between;
+}
+.logo{display:flex; align-items:center; gap:0.6rem; font-weight:700}
+.logo img{height:38px; border-radius:8px; object-fit:cover}
+
+/* Navigation links */
+.nav-links{display:flex; gap:1rem; align-items:center}
+.nav-links a{color:white; text-decoration:none; padding:0.4rem 0.7rem; border-radius:8px;}
+.nav-links a:hover{background:rgba(255,255,255,0.08)}
+
+/* Hero */
+.hero{
+  display:flex; gap:1.5rem; align-items:center; padding:2rem 0;
+}
+.hero .hero-text{flex:1}
+.hero h1{font-size:2.1rem; margin:0 0 0.4rem}
+.hero p{color:var(--muted)}
+.hero .hero-img img{max-width:320px; border-radius:12px;}
+
+/*  this is for Products page specific styling */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.products-grid .card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 20px rgba(11,103,164,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.products-grid .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(11,103,164,0.15);
+}
+
+.products-grid .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 0.8rem;
+}
+
+.products-grid .card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.products-grid .card p {
+  flex: 1;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.products-grid .card .btn {
+  flex: 1;
+}
+
+/* Buttons (reused) */
+.btn{display:inline-block; padding:0.5rem 0.8rem; border-radius:10px; cursor:pointer; border:none; background:var(--primary); color:white; text-decoration:none}
+.btn.secondary{background:transparent; color:var(--primary); border:2px solid var(--primary)}
+
+/* Forms */
+.form-row{display:flex; gap:0.6rem; margin-bottom:0.6rem}
+.form-row .field{flex:1}
+label{display:block; font-size:0.85rem; margin-bottom:0.25rem}
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], textarea, select{
+  width:100%; padding:0.6rem; border-radius:8px; border:1px solid #ddd; outline:none;
+}
+input:invalid{border-color:#dd6b6b}
+
+/* Cart table */
+.table{width:100%; border-collapse:collapse; margin-bottom:1rem}
+.table th, .table td{padding:0.6rem; border-bottom:1px solid #eee; text-align:left}
+.table th{background:#f3f7fb}
+
+/* Responsive — mobile layout (min 600px layout asked in storyboard) */
+@media (max-width:599px){
+  .hero{flex-direction:column; text-align:center}
+  .nav-links{display:none} /* simple mobile nav; you can expand to hamburger if desired */
+}
+
+/* Desktop layout adjustments (min 950px requested) */
+@media (min-width:950px){
+  .hero h1{font-size:2.6rem}
+  .logo img{height:46px}
+}
+
+/* Accessibility / focus */
+a:focus, button:focus, input:focus{outline:3px solid rgba(11,103,164,0.15); outline-offset:2px}
+
+/* Footer */
+.footer{padding:1rem 0; color:var(--muted); text-align:center; font-size:0.9rem}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>HomeDecor — Welcome</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><img src="../Assets/logo.png" alt="logo"><span>HomeDecor</span></div>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Unique Home Decor — thoughtfully curated</h1>
+        <p>Handpicked decor items to add personality and warmth to your space. Free local pickup and easy returns.</p>
+        <p><a class="btn" href="products.html">Shop Now</a></p>
+      </div>
+      <div class="hero-img">
+        <img src="../Assets/u.jpg" alt="green ivy bedside lamp ">
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured Products</h2>
+      <div id="products-grid" class="products-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> HomeDecor — All rights reserved</div>
+  </footer>
+  
+
+  <script src="../scripts.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
